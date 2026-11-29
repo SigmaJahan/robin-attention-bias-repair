@@ -165,3 +165,7 @@ If you use ROBIN, please cite the paper:
   doi       = {10.1109/ICSME67971.2026.00125}
 }
 ```
+
+## License
+
+MIT (see [LICENSE](LICENSE)).

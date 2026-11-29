@@ -6,6 +6,7 @@ authors:
   - family-names: "Jahan"
     given-names: "Sigma"
 repository-code: "https://github.com/SigmaJahan/robin-artifact-icsme2026"
+license: MIT
 preferred-citation:
   type: conference-paper
   title: "Toward Localizing and Repairing Bias in Transformer Attention Heads"
