@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "ROBIN: Repair Of Bias via INtervention (artifact)"
+type: software
+authors:
+  - family-names: "Jahan"
+    given-names: "Sigma"
+repository-code: "https://github.com/SigmaJahan/robin-artifact-icsme2026"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Toward Localizing and Repairing Bias in Transformer Attention Heads"
+  authors:
+    - family-names: "Jahan"
+      given-names: "Sigma"
+  collection-title: "2026 IEEE International Conference on Software Maintenance and Evolution (ICSME)"
+  start: 1067
+  end: 1072
+  year: 2026
+  doi: "10.1109/ICSME67971.2026.00125"

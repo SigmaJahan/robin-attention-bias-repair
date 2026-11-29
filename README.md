@@ -156,10 +156,16 @@ All weights are loaded via Hugging Face Transformers.
 If you use ROBIN, please cite the paper:
 
 ```
-@inproceedings{robin2026,
-  author    = {Anonymous},
+@inproceedings{jahan2026robin,
+  author    = {Jahan, Sigma},
   title     = {Toward Localizing and Repairing Bias in Transformer Attention Heads},
-  booktitle = {Proc. ICSME (Vision Track)},
-  year      = {2026}
+  booktitle = {Proceedings of the IEEE International Conference on Software Maintenance and Evolution (ICSME)},
+  pages     = {1067--1072},
+  year      = {2026},
+  doi       = {10.1109/ICSME67971.2026.00125}
 }
 ```
+
+## License
+
+MIT (see [LICENSE](LICENSE)).
