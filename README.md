@@ -8,6 +8,19 @@ transformer language models. It ranks attention heads by their sensitivity
 to fairness probes and removes a small bias subspace from the top-k head
 outputs at inference, rather than zeroing the heads.
 
+<p align="center">
+  <img src="figures/robin-workflow.png" alt="ROBIN workflow. Stage 1 ranks attention heads and Stage 2 removes a bias subspace from the selected heads" width="60%">
+  <br>
+  <em>ROBIN workflow.</em>
+</p>
+
+<p align="center">
+  <img src="figures/winobias-gap-by-model.png" alt="WinoBias gap against the number of modified heads for four models" width="48%">
+  <img src="figures/bert-gap-vs-loss.png" alt="WinoBias gap against language-modeling loss on BERT for three head-ranking methods" width="48%">
+  <br>
+  <em>Left, ROBIN across the four models as k varies. Right, WinoBias gap against language-modeling loss on BERT as k varies.</em>
+</p>
+
 ## Contents
 
 ```
