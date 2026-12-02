@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Jahan"
     given-names: "Sigma"
-repository-code: "https://github.com/SigmaJahan/robin-artifact-icsme2026"
+repository-code: "https://github.com/SigmaJahan/robin-attention-bias-repair"
 license: MIT
 preferred-citation:
   type: conference-paper

@@ -11,7 +11,7 @@ outputs at inference, rather than zeroing the heads.
 ## Contents
 
 ```
-robin-artifact-icsme2026/
+robin-attention-bias-repair/
 ├── robin/                Python package
 │   ├── probes.py           Builds WinoBias / StereoSet pair sets
 │   ├── ranking.py          Gradient, SquaredGrad, ROBIN head rankings
